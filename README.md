@@ -12,11 +12,11 @@
 * Custom solutions tailored to your needs
 
 ### Some of my projects:
-* https://github.com/ml-snz/simple-password-checker
-* https://github.com/ml-snz/discord-bot
-* https://github.com/ml-snz/flask-system
-* https://github.com/ml-snz/hexium
-* https://github.com/ml-snz/simple-chat
+* https://github.com/ml-sz/simple-password-checker
+* https://github.com/ml-sz/discord-bot
+* https://github.com/ml-sz/flask-system
+* https://github.com/ml-sz/hexium
+* https://github.com/ml-sz/simple-chat
 
 #### Got an idea? DM me and let's build it.
 
